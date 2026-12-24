@@ -36,6 +36,8 @@
 
 #### 🔨 My recent Pull Requests
 
+- [feat(ai,catalog): report dollar spend usage for enterprise Devin accounts](https://github.com/can1357/oh-my-pi/pull/24244) on [can1357/oh-my-pi](https://github.com/can1357/oh-my-pi) (today)
+- [feat(devin): parse enterprise ACU and dollar usage in GetUserStatus](https://github.com/router-for-me/CLIProxyAPI/pull/9298) on [router-for-me/CLIProxyAPI](https://github.com/router-for-me/CLIProxyAPI) (today)
 - [fix(ai): fall back to subscription usage for non-rate-limit Factory Droid accounts](https://github.com/can1357/oh-my-pi/pull/22773) on [can1357/oh-my-pi](https://github.com/can1357/oh-my-pi) (1 week ago)
 - [feat(ai,catalog): report ACU usage for ACU-billed Devin accounts](https://github.com/can1357/oh-my-pi/pull/22677) on [can1357/oh-my-pi](https://github.com/can1357/oh-my-pi) (1 week ago)
 - [fix(ai): report Codex spend-cap credits for credit-billed workspace seats](https://github.com/can1357/oh-my-pi/pull/16973) on [can1357/oh-my-pi](https://github.com/can1357/oh-my-pi) (2 months ago)
@@ -44,8 +46,6 @@
 - [Adapt Shenzhen accounts to electricity-calendar endpoints (2026-09 CSG migration)](https://github.com/windyboy/china_southern_power_grid_stat/pull/6) on [windyboy/china_southern_power_grid_stat](https://github.com/windyboy/china_southern_power_grid_stat) (3 months ago)
 - [fix(ai/providers): declare Codex workspace data residency from token claims](https://github.com/can1357/oh-my-pi/pull/9128) on [can1357/oh-my-pi](https://github.com/can1357/oh-my-pi) (4 months ago)
 - [ci: validate display work queue fallback](https://github.com/DusKing1/zmk/pull/3) on [DusKing1/zmk](https://github.com/DusKing1/zmk) (4 months ago)
-- [CI validation for display work queue choices](https://github.com/DusKing1/zmk/pull/2) on [DusKing1/zmk](https://github.com/DusKing1/zmk) (4 months ago)
-- [CI validation for zmkfirmware/zmk#3460](https://github.com/DusKing1/zmk/pull/1) on [DusKing1/zmk](https://github.com/DusKing1/zmk) (4 months ago)
 
 #### ⭐ Recent Stars
 
