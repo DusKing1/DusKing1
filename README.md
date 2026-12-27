@@ -2,11 +2,11 @@
 
 #### 👷 Check out what I'm currently working on
 
-- [DusKing1/omp-plugins](https://github.com/DusKing1/omp-plugins) - Plugins for oh-my-pi (omp), installable via omp&#39;s marketplace (6 days ago)
+- [DusKing1/omp-plugins](https://github.com/DusKing1/omp-plugins) - Plugins for oh-my-pi (omp), installable via omp&#39;s marketplace (1 week ago)
 - [can1357/oh-my-pi](https://github.com/can1357/oh-my-pi) - ⌥ Coding agent with the IDE wired in. Built by Stencil Labs. (1 week ago)
 - [DusKing1/ha-tcl-tv](https://github.com/DusKing1/ha-tcl-tv) - TCL 电视 Home Assistant 局域网遥控 · Liquid Glass 圆盘卡片 · 完整协议参考 (2 months ago)
 - [DusKing1/opencode-anthropic-console](https://github.com/DusKing1/opencode-anthropic-console) -  (4 months ago)
-- [flightng/docs](https://github.com/flightng/docs) - Docs for FlightNG (5 months ago)
+- [flightng/docs](https://github.com/flightng/docs) - Docs for FlightNG (6 months ago)
 - [DusKing1/opencode-openai-residency](https://github.com/DusKing1/opencode-openai-residency) - OpenCode plugin: adds x-openai-internal-codex-residency header for OpenAI Enterprise data residency support (6 months ago)
 - [DusKing1/opencode-anthropic-auth](https://github.com/DusKing1/opencode-anthropic-auth) -  (9 months ago)
 - [DusKing1/opencode-anthropic-context-1m](https://github.com/DusKing1/opencode-anthropic-context-1m) - OpenCode plugin to enable 1M context window for supported Anthropic Claude models (9 months ago)
@@ -28,7 +28,7 @@
 
 #### 🔭 Latest releases I've contributed to
 
-- [can1357/oh-my-pi](https://github.com/can1357/oh-my-pi) ([v19.8.14](https://github.com/can1357/oh-my-pi/releases/tag/v19.8.14), 2 days ago) - ⌥ Coding agent with the IDE wired in. Built by Stencil Labs.
+- [can1357/oh-my-pi](https://github.com/can1357/oh-my-pi) ([v19.8.14](https://github.com/can1357/oh-my-pi/releases/tag/v19.8.14), 3 days ago) - ⌥ Coding agent with the IDE wired in. Built by Stencil Labs.
 - [DusKing1/ha-tcl-tv](https://github.com/DusKing1/ha-tcl-tv) ([v0.3.2](https://github.com/DusKing1/ha-tcl-tv/releases/tag/v0.3.2), 2 months ago) - TCL 电视 Home Assistant 局域网遥控 · Liquid Glass 圆盘卡片 · 完整协议参考
 - [DusKing1/opencode-anthropic-console](https://github.com/DusKing1/opencode-anthropic-console) ([v0.3.2](https://github.com/DusKing1/opencode-anthropic-console/releases/tag/v0.3.2), 4 months ago) - 
 - [dlaidig/vqf](https://github.com/dlaidig/vqf) ([v2.1.2](https://github.com/dlaidig/vqf/releases/tag/v2.1.2), 5 months ago) - 
@@ -36,9 +36,9 @@
 
 #### 🔨 My recent Pull Requests
 
-- [feat(ai,catalog): report dollar spend usage for enterprise Devin accounts](https://github.com/can1357/oh-my-pi/pull/24244) on [can1357/oh-my-pi](https://github.com/can1357/oh-my-pi) (2 days ago)
-- [feat(devin): parse enterprise ACU and dollar usage in GetUserStatus](https://github.com/router-for-me/CLIProxyAPI/pull/9298) on [router-for-me/CLIProxyAPI](https://github.com/router-for-me/CLIProxyAPI) (2 days ago)
-- [fix(ai): fall back to subscription usage for non-rate-limit Factory Droid accounts](https://github.com/can1357/oh-my-pi/pull/22773) on [can1357/oh-my-pi](https://github.com/can1357/oh-my-pi) (1 week ago)
+- [feat(ai,catalog): report dollar spend usage for enterprise Devin accounts](https://github.com/can1357/oh-my-pi/pull/24244) on [can1357/oh-my-pi](https://github.com/can1357/oh-my-pi) (3 days ago)
+- [feat(devin): parse enterprise ACU and dollar usage in GetUserStatus](https://github.com/router-for-me/CLIProxyAPI/pull/9298) on [router-for-me/CLIProxyAPI](https://github.com/router-for-me/CLIProxyAPI) (3 days ago)
+- [fix(ai): fall back to subscription usage for non-rate-limit Factory Droid accounts](https://github.com/can1357/oh-my-pi/pull/22773) on [can1357/oh-my-pi](https://github.com/can1357/oh-my-pi) (2 weeks ago)
 - [feat(ai,catalog): report ACU usage for ACU-billed Devin accounts](https://github.com/can1357/oh-my-pi/pull/22677) on [can1357/oh-my-pi](https://github.com/can1357/oh-my-pi) (2 weeks ago)
 - [fix(ai): report Codex spend-cap credits for credit-billed workspace seats](https://github.com/can1357/oh-my-pi/pull/16973) on [can1357/oh-my-pi](https://github.com/can1357/oh-my-pi) (2 months ago)
 - [fix(catalog): extend Devin model discovery timeout to 15s](https://github.com/can1357/oh-my-pi/pull/16668) on [can1357/oh-my-pi](https://github.com/can1357/oh-my-pi) (2 months ago)
@@ -51,7 +51,7 @@
 
 - [LAP87/OpenDJI](https://github.com/LAP87/OpenDJI) - Open research, UI mods and internal analog video SDR for DJI Goggles 2 (G2, Pigeon), Goggles 3 and Goggles N3 (G3/N3, Sparrow2). ADB root tooling for G3/N3. (2 weeks ago)
 - [herdrdev/herdr-app](https://github.com/herdrdev/herdr-app) - herdr desktop app (1 month ago)
-- [gehee/fpvOS](https://github.com/gehee/fpvOS) - Open firmware for FPV vrx and vtx (1 month ago)
+- [gehee/fpvOS](https://github.com/gehee/fpvOS) - Open firmware for FPV vrx and vtx (2 months ago)
 - [ace-cooper/AceMicroFlyer-ESP32](https://github.com/ace-cooper/AceMicroFlyer-ESP32) - A ESP32-C3 Super Mini Micro Drone Project (2 months ago)
 - [TimHanewich/centauri](https://github.com/TimHanewich/centauri) - A complete, custom-built quadcopter system (flight controller, transmitter, telemetry tools) built entirely from scratch in Python on a Raspberry Pi Pico, no off-the-shelf flight controller required. (2 months ago)
 - [makerspet/oomwoo](https://github.com/makerspet/oomwoo) - Open-source vacuum robot cleaner (2 months ago)
