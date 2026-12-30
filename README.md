@@ -2,7 +2,7 @@
 
 #### 👷 Check out what I'm currently working on
 
-- [can1357/oh-my-pi](https://github.com/can1357/oh-my-pi) - ⌥ Coding agent with the IDE wired in. Built by Stencil Labs. (4 days ago)
+- [can1357/oh-my-pi](https://github.com/can1357/oh-my-pi) - ⌥ Coding agent with the IDE wired in. Built by Stencil Labs. (5 days ago)
 - [DusKing1/omp-plugins](https://github.com/DusKing1/omp-plugins) - Plugins for oh-my-pi (omp), installable via omp&#39;s marketplace (1 week ago)
 - [DusKing1/ha-tcl-tv](https://github.com/DusKing1/ha-tcl-tv) - TCL 电视 Home Assistant 局域网遥控 · Liquid Glass 圆盘卡片 · 完整协议参考 (2 months ago)
 - [DusKing1/opencode-anthropic-console](https://github.com/DusKing1/opencode-anthropic-console) -  (4 months ago)
@@ -28,16 +28,16 @@
 
 #### 🔭 Latest releases I've contributed to
 
-- [can1357/oh-my-pi](https://github.com/can1357/oh-my-pi) ([v19.8.16](https://github.com/can1357/oh-my-pi/releases/tag/v19.8.16), today) - ⌥ Coding agent with the IDE wired in. Built by Stencil Labs.
-- [DusKing1/ha-tcl-tv](https://github.com/DusKing1/ha-tcl-tv) ([v0.3.2](https://github.com/DusKing1/ha-tcl-tv/releases/tag/v0.3.2), 2 months ago) - TCL 电视 Home Assistant 局域网遥控 · Liquid Glass 圆盘卡片 · 完整协议参考
+- [can1357/oh-my-pi](https://github.com/can1357/oh-my-pi) ([v19.9.0](https://github.com/can1357/oh-my-pi/releases/tag/v19.9.0), 1 day ago) - ⌥ Coding agent with the IDE wired in. Built by Stencil Labs.
+- [DusKing1/ha-tcl-tv](https://github.com/DusKing1/ha-tcl-tv) ([v0.3.2](https://github.com/DusKing1/ha-tcl-tv/releases/tag/v0.3.2), 3 months ago) - TCL 电视 Home Assistant 局域网遥控 · Liquid Glass 圆盘卡片 · 完整协议参考
 - [DusKing1/opencode-anthropic-console](https://github.com/DusKing1/opencode-anthropic-console) ([v0.3.2](https://github.com/DusKing1/opencode-anthropic-console/releases/tag/v0.3.2), 4 months ago) - 
 - [dlaidig/vqf](https://github.com/dlaidig/vqf) ([v2.1.2](https://github.com/dlaidig/vqf/releases/tag/v2.1.2), 5 months ago) - 
 - [DusKing1/opencode-openai-residency](https://github.com/DusKing1/opencode-openai-residency) ([v1.2.0](https://github.com/DusKing1/opencode-openai-residency/releases/tag/v1.2.0), 6 months ago) - OpenCode plugin: adds x-openai-internal-codex-residency header for OpenAI Enterprise data residency support
 
 #### 🔨 My recent Pull Requests
 
-- [feat(ai,catalog): report dollar spend usage for enterprise Devin accounts](https://github.com/can1357/oh-my-pi/pull/24244) on [can1357/oh-my-pi](https://github.com/can1357/oh-my-pi) (5 days ago)
-- [feat(devin): parse enterprise ACU and dollar usage in GetUserStatus](https://github.com/router-for-me/CLIProxyAPI/pull/9298) on [router-for-me/CLIProxyAPI](https://github.com/router-for-me/CLIProxyAPI) (5 days ago)
+- [feat(ai,catalog): report dollar spend usage for enterprise Devin accounts](https://github.com/can1357/oh-my-pi/pull/24244) on [can1357/oh-my-pi](https://github.com/can1357/oh-my-pi) (6 days ago)
+- [feat(devin): parse enterprise ACU and dollar usage in GetUserStatus](https://github.com/router-for-me/CLIProxyAPI/pull/9298) on [router-for-me/CLIProxyAPI](https://github.com/router-for-me/CLIProxyAPI) (6 days ago)
 - [fix(ai): fall back to subscription usage for non-rate-limit Factory Droid accounts](https://github.com/can1357/oh-my-pi/pull/22773) on [can1357/oh-my-pi](https://github.com/can1357/oh-my-pi) (2 weeks ago)
 - [feat(ai,catalog): report ACU usage for ACU-billed Devin accounts](https://github.com/can1357/oh-my-pi/pull/22677) on [can1357/oh-my-pi](https://github.com/can1357/oh-my-pi) (2 weeks ago)
 - [fix(ai): report Codex spend-cap credits for credit-billed workspace seats](https://github.com/can1357/oh-my-pi/pull/16973) on [can1357/oh-my-pi](https://github.com/can1357/oh-my-pi) (2 months ago)
@@ -45,7 +45,7 @@
 - [feat(ai,catalog): add native Factory Droid provider (continues #8577)](https://github.com/can1357/oh-my-pi/pull/13276) on [can1357/oh-my-pi](https://github.com/can1357/oh-my-pi) (3 months ago)
 - [Adapt Shenzhen accounts to electricity-calendar endpoints (2026-09 CSG migration)](https://github.com/windyboy/china_southern_power_grid_stat/pull/6) on [windyboy/china_southern_power_grid_stat](https://github.com/windyboy/china_southern_power_grid_stat) (3 months ago)
 - [fix(ai/providers): declare Codex workspace data residency from token claims](https://github.com/can1357/oh-my-pi/pull/9128) on [can1357/oh-my-pi](https://github.com/can1357/oh-my-pi) (4 months ago)
-- [ci: validate display work queue fallback](https://github.com/DusKing1/zmk/pull/3) on [DusKing1/zmk](https://github.com/DusKing1/zmk) (4 months ago)
+- [ci: validate display work queue fallback](https://github.com/DusKing1/zmk/pull/3) on [DusKing1/zmk](https://github.com/DusKing1/zmk) (5 months ago)
 
 #### ⭐ Recent Stars
 
