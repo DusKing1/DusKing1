@@ -2,7 +2,7 @@
 
 #### 👷 Check out what I'm currently working on
 
-- [can1357/oh-my-pi](https://github.com/can1357/oh-my-pi) - ⌥ Coding agent with the IDE wired in. Built by Stencil Labs. (5 days ago)
+- [can1357/oh-my-pi](https://github.com/can1357/oh-my-pi) - ⌥ Coding agent with the IDE wired in. Built by Stencil Labs. (6 days ago)
 - [DusKing1/omp-plugins](https://github.com/DusKing1/omp-plugins) - Plugins for oh-my-pi (omp), installable via omp&#39;s marketplace (1 week ago)
 - [DusKing1/ha-tcl-tv](https://github.com/DusKing1/ha-tcl-tv) - TCL 电视 Home Assistant 局域网遥控 · Liquid Glass 圆盘卡片 · 完整协议参考 (2 months ago)
 - [DusKing1/opencode-anthropic-console](https://github.com/DusKing1/opencode-anthropic-console) -  (4 months ago)
@@ -28,7 +28,7 @@
 
 #### 🔭 Latest releases I've contributed to
 
-- [can1357/oh-my-pi](https://github.com/can1357/oh-my-pi) ([v19.9.1](https://github.com/can1357/oh-my-pi/releases/tag/v19.9.1), today) - ⌥ Coding agent with the IDE wired in. Built by Stencil Labs.
+- [can1357/oh-my-pi](https://github.com/can1357/oh-my-pi) ([v19.9.1](https://github.com/can1357/oh-my-pi/releases/tag/v19.9.1), 1 day ago) - ⌥ Coding agent with the IDE wired in. Built by Stencil Labs.
 - [DusKing1/ha-tcl-tv](https://github.com/DusKing1/ha-tcl-tv) ([v0.3.2](https://github.com/DusKing1/ha-tcl-tv/releases/tag/v0.3.2), 3 months ago) - TCL 电视 Home Assistant 局域网遥控 · Liquid Glass 圆盘卡片 · 完整协议参考
 - [DusKing1/opencode-anthropic-console](https://github.com/DusKing1/opencode-anthropic-console) ([v0.3.2](https://github.com/DusKing1/opencode-anthropic-console/releases/tag/v0.3.2), 4 months ago) - 
 - [dlaidig/vqf](https://github.com/dlaidig/vqf) ([v2.1.2](https://github.com/dlaidig/vqf/releases/tag/v2.1.2), 5 months ago) - 
@@ -36,8 +36,8 @@
 
 #### 🔨 My recent Pull Requests
 
-- [feat(ai,catalog): report dollar spend usage for enterprise Devin accounts](https://github.com/can1357/oh-my-pi/pull/24244) on [can1357/oh-my-pi](https://github.com/can1357/oh-my-pi) (6 days ago)
-- [feat(devin): parse enterprise ACU and dollar usage in GetUserStatus](https://github.com/router-for-me/CLIProxyAPI/pull/9298) on [router-for-me/CLIProxyAPI](https://github.com/router-for-me/CLIProxyAPI) (6 days ago)
+- [feat(ai,catalog): report dollar spend usage for enterprise Devin accounts](https://github.com/can1357/oh-my-pi/pull/24244) on [can1357/oh-my-pi](https://github.com/can1357/oh-my-pi) (1 week ago)
+- [feat(devin): parse enterprise ACU and dollar usage in GetUserStatus](https://github.com/router-for-me/CLIProxyAPI/pull/9298) on [router-for-me/CLIProxyAPI](https://github.com/router-for-me/CLIProxyAPI) (1 week ago)
 - [fix(ai): fall back to subscription usage for non-rate-limit Factory Droid accounts](https://github.com/can1357/oh-my-pi/pull/22773) on [can1357/oh-my-pi](https://github.com/can1357/oh-my-pi) (2 weeks ago)
 - [feat(ai,catalog): report ACU usage for ACU-billed Devin accounts](https://github.com/can1357/oh-my-pi/pull/22677) on [can1357/oh-my-pi](https://github.com/can1357/oh-my-pi) (2 weeks ago)
 - [fix(ai): report Codex spend-cap credits for credit-billed workspace seats](https://github.com/can1357/oh-my-pi/pull/16973) on [can1357/oh-my-pi](https://github.com/can1357/oh-my-pi) (2 months ago)
@@ -58,7 +58,7 @@
 - [larashero3-dotcom/lieflat-charts](https://github.com/larashero3-dotcom/lieflat-charts) - Data visualization Skill for AI Agents, turning data into polished, interactive HTML charts. 面向 AI Agents 的数据可视化 Skill，将数据快速生成精致、可交互的 HTML 图表。 (2 months ago)
 - [ovis-sh/ovis](https://github.com/ovis-sh/ovis) - Your coding agents, on desktop, phone and browser. Chat with Claude Code, Codex and other agents running on your computer, and answer them with a tap. (2 months ago)
 - [ZingerLittleBee/Heeler](https://github.com/ZingerLittleBee/Heeler) - iPhone &amp; iPad agent console for Claude Code, Codex and other coding agents on your own machines, over SSH. Works with Herdr TUI, Herdr desktop (Herdr Core), Tmux and Rex. Free and open source. (2 months ago)
-- [Qrome/QLiteOSD](https://github.com/Qrome/QLiteOSD) - Arduino based OSD for DJI FPV (2 months ago)
+- [Qrome/QLiteOSD](https://github.com/Qrome/QLiteOSD) - Arduino based OSD for DJI FPV (3 months ago)
 
 #### 💬 Feedback
 
